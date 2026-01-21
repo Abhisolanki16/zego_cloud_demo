@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412637931617",
+    "project_id": "zego-voice-call-demo-8c73b",
+    "storage_bucket": "zego-voice-call-demo-8c73b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412637931617:android:7b01751d5d9bfabc8be220",
+        "android_client_info": {
+          "package_name": "com.example.zego_cloud_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr3hrNHk195yUc0dCRXN3Bu005sy5UCyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
